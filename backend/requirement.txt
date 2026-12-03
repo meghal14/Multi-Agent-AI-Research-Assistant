@@ -1,0 +1,16 @@
+# LLM and agent framework
+langchain
+langchain-core
+langchain-groq
+langgraph
+
+# Search tool (Tavily)
+langchain-tavily
+
+# Web scraping tool (BeautifulSoup)
+beautifulsoup4
+requests
+lxml
+
+# Environment variables and configuration
+python-dotenv

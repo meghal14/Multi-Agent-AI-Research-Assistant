@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Research Report | AI Research Assistant</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f4f6fb;
+            color: #202938;
+        }
+
+        .navbar {
+            background: #172554;
+        }
+
+        .main-container {
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        .result-card {
+            background: white;
+            border: none;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 24px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+
+        .report-content {
+            line-height: 1.8;
+            overflow-wrap: anywhere;
+        }
+
+        .report-content h1,
+        .report-content h2,
+        .report-content h3 {
+            margin-top: 24px;
+            margin-bottom: 12px;
+            color: #172554;
+        }
+
+        .report-content table {
+            width: 100%;
+            margin: 18px 0;
+            border-collapse: collapse;
+        }
+
+        .report-content th,
+        .report-content td {
+            border: 1px solid #dee2e6;
+            padding: 10px;
+        }
+
+        .report-content th {
+            background: #eef2ff;
+        }
+
+        .report-content pre {
+            background: #f1f5f9;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+
+        .section-title {
+            font-weight: 700;
+            color: #172554;
+            margin-bottom: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark px-4 py-3">
+    <span class="navbar-brand fw-bold">
+        AI Research Assistant
+    </span>
+
+    <a href="/" class="btn btn-outline-light btn-sm">
+        New Research
+    </a>
+</nav>
+
+<div class="container main-container">
+
+    <div class="mb-4">
+        <p class="text-secondary mb-1">Research Topic</p>
+        <h2 class="fw-bold"><%= topic %></h2>
+        <span class="badge bg-success">Research Completed</span>
+    </div>
+
+    <!-- Final Report -->
+    <div class="result-card">
+        <h3 class="section-title">📄 Research Report</h3>
+
+        <div class="report-content">
+            <%- report %>
+        </div>
+    </div>
+
+    <!-- Critic Feedback -->
+    <div class="result-card">
+        <h3 class="section-title">🔍 Critic Feedback</h3>
+
+        <div class="report-content">
+            <%- feedback %>
+        </div>
+    </div>
+
+    <!-- Search Results -->
+    <div class="result-card">
+        <h3 class="section-title">🌐 Search Agent Results</h3>
+
+        <div class="report-content">
+            <%- searchResults %>
+        </div>
+    </div>
+
+    <!-- Reader Results -->
+    <div class="result-card">
+        <h3 class="section-title">📚 Reader Agent Results</h3>
+
+        <div class="report-content">
+            <%- readerResults %>
+        </div>
+    </div>
+
+    <div class="text-center mb-5">
+        <a href="/" class="btn btn-primary px-4">
+            Start New Research
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>

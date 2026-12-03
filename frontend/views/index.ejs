@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MultiAgent Index Page</title>
+</head>
+<body>
+    <!-- navbar -->
+    <nav class="navbar bg-1 fg-2">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="https://thumbs.dreamstime.com/b/statistics-research-icon-vector-flat-style-analysis-data-growth-graph-magnifier-analyzing-analytics-information-explore-88966989.jpg" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+                MeghalSearch
+            </a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="text-center">
+        <h1 class="display-4">AI Research Assistant</h1>
+        <p class="lead">Your research partner powered by AI</p>
+    </div>
+    </div>
+ 
+
+    <!-- Form format input -->
+    <form action="/research", method="POST", name="topic">
+    <!-- card -->
+    <div class="card w-75 mb-3 mx-auto mt-4 p-4 shadow-sm">
+        <div class="card-body">
+            <h4 class="card-title">Start Research</h4>
+            <p class="card-text">Enter a topic to begin your research.</p>
+            <input name="topic" type="text" placeholder="e.g Imapct of Ai on Study">
+            <button class="btn btn-primary" type="submit">Start</button>
+        </div>
+    </div>
+    </form>
+
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
