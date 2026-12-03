@@ -60,7 +60,7 @@ Multi Agent Project/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/meghal14/Multi-Agent-AI-Research-Assistant.git
 cd Multi-Agent-AI-Research-Assistant
 ```
 
@@ -159,5 +159,3 @@ B.Tech Artificial Intelligence Student
 
 GitHub: https://github.com/meghal14
 ```
-
-**Note:** Replace `YOUR_REPOSITORY_URL` with your actual GitHub repository URL. Keep your actual API keys only in `.env`, never in GitHub.
