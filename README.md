@@ -1,16 +1,18 @@
 # Multi-Agent AI Research Assistant
 
-An AI-powered research assistant that uses multiple AI agents to search the web, read relevant content, generate detailed research reports, and evaluate the generated reports.
+Multi-Agent AI Research Assistant is an AI-powered application that automates web-based research using specialized AI agents. It searches the web, extracts relevant information, generates structured research reports, and evaluates the generated content using a critic agent.
+
+Built with Python, LangChain, Groq, Tavily, FastAPI, and Node.js, the application combines an AI-powered backend with a web-based interface to simplify the research process.
 
 ## Features
 
-- **Query Classification:** Classifies user queries into General and Research categories.
-- **General AI Chat:** Answers normal conversational queries using Groq LLM.
-- **Web Search:** Searches the internet using Tavily.
-- **Reader Agent:** Extracts relevant information from web pages.
-- **Writer Agent:** Generates structured research reports.
-- **Critic Agent:** Reviews and evaluates generated reports.
-- **Web Interface:** Simple chatbot and research report interface.
+**Query Classification:** Identifies whether a query is general or research-related.
+**Web Search Agent**: Retrieves relevant information from the internet using Tavily.
+**Reader Agent:** Extracts useful information from selected web pages.
+**Writer Agent:** Generates structured research reports using an LLM.
+**Critic Agent:** Evaluates generated reports and provides feedback, strengths, and improvement suggestions.
+**General AI Chat:** Handles general conversational queries using Groq.
+**Web Interface:** Provides an interface for submitting queries and viewing research results.
 
 ## Tech Stack
 
